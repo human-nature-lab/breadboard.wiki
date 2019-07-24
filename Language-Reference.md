@@ -181,7 +181,7 @@ This method removes all edges and vertices from the graph. Note: This does not d
 
 ##### g.getEdge(v1, v2)
 
-This method returns a vertex as identified by the provided ID or null if no vertex exists.
+This method returns an Edge as identified by the two connected vertices or null if no edge exists between the vertices.
 
 ###### Parameters
   - **v1, v2**: Two vertices, as returned by g.getVertex, that are connected by an edge 
